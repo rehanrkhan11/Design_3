@@ -1,0 +1,10 @@
+{
+  "description": "Creates customizable Instagram post and story templates for small business product launches, streamlining cohesive social media campaigns with modern designs.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
